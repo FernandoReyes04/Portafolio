@@ -1,0 +1,206 @@
+/* 🎨 Fondo con gradiente animado azul marino y blanco */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+.bg-gray-900 {
+    background: linear-gradient(135deg, #001f3f 0%, #003d7a 25%, #0066cc 50%, #e0f2ff 75%, #ffffff 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    position: relative;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ✨ Efecto de partículas flotantes */
+.bg-gray-900::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    radial-gradient(circle, rgba(0, 204, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px, 80px 80px;
+    background-position: 0 0, 40px 40px;
+    animation: particleFloat 20s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-100px);
+    }
+}
+
+/* 🌟 Nombre principal con efecto brillante */
+.text-6xl {
+    font-size: 5rem !important;
+    font-weight: 900 !important;
+    background: linear-gradient(90deg, #00d4ff, #0099ff, #ffffff, #00d4ff);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
+    text-shadow: 0 0 30px rgba(0, 212, 255, 0.5),
+    0 0 60px rgba(0, 153, 255, 0.3);
+    letter-spacing: 0.05em;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
+}
+
+/* 💌 Contenedor del correo con botón de copiar */
+.email-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 12px 24px;
+    border-radius: 50px;
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 212, 255, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.email-container:hover {
+    border-color: rgba(0, 212, 255, 0.6);
+    box-shadow: 0 12px 40px rgba(0, 212, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.email-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.02em;
+}
+
+.copy-button {
+    background: linear-gradient(135deg, #00d4ff, #0099ff);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+}
+
+.copy-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.6);
+}
+
+.copy-button:active {
+    transform: scale(0.95);
+}
+
+.copy-button.copied {
+    background: linear-gradient(135deg, #00ff88, #00cc66);
+    animation: pulse 0.5s ease;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+/* 🎯 Texto blanco mejorado para todo el contenido */
+.text-white, .text-gray-300, .text-gray-400 {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* 🎨 Secciones con efecto glassmorphism */
+.bg-gray-800 {
+    background: rgba(0, 31, 63, 0.3) !important;
+    backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 💎 Títulos de sección con brillo */
+.text-cyan-400 {
+    color: #00d4ff !important;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+    font-weight: 700 !important;
+}
+
+/* 🎴 Cards de proyectos y certificados mejorados */
+.bg-gray-700, .bg-gray-800.rounded-xl {
+    background: rgba(255, 255, 255, 0.08) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.bg-gray-700:hover, .bg-gray-800.rounded-xl:hover {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(0, 212, 255, 0.5);
+    box-shadow: 0 10px 40px rgba(0, 212, 255, 0.3);
+}
+
+/* 🔧 Iconos de tecnologías con efecto hover */
+img[alt] {
+    filter: drop-shadow(0 4px 8px rgba(0, 212, 255, 0.3));
+    transition: transform 0.3s ease;
+}
+
+img[alt]:hover {
+    transform: translateY(-5px) scale(1.1);
+    filter: drop-shadow(0 8px 16px rgba(0, 212, 255, 0.5));
+}
+
+/* 📱 Responsive para móviles */
+@media (max-width: 768px) {
+    .text-6xl {
+        font-size: 3rem !important;
+    }
+
+    .email-text {
+        font-size: 1.1rem;
+    }
+
+    .email-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

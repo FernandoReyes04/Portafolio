@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #001f3f, #87CEEB);
+    color: #f4faff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 🏠 HOME */
+.landing-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-section {
+    text-align: center;
+}
+
+.profile-pic-container {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid rgba(135, 206, 235, 0.5);
+    box-shadow: 0 0 20px rgba(135, 206, 235, 0.3);
+    margin: 0 auto 1.5rem;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.name-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #87CEEB;
+    text-shadow: 0 0 15px rgba(135, 206, 235, 0.6);
+}
+
+.email-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    justify-content: center;
+}
+
+.email-text {
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+.copy-button {
+    background: #87CEEB;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copy-button:hover {
+    background: #6ec6e6;
+    transform: scale(1.05);
+}
+
+.copy-button.copied {
+    background: #4caf50;
+}
+
+/* 🧠 ABOUT */
+.about-section {
+    margin-top: 2rem;
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.about-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #e8f8ff;
+}
+
+.highlight {
+    color: #FFD700;
+    font-weight: 600;
+}
+
+/* 🌐 SOCIALS */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.social-icon img {
+    width: 35px;
+    height: 35px;
+    filter: drop-shadow(0 0 8px rgba(135, 206, 235, 0.4));
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icon:hover img {
+    transform: translateY(-5px) scale(1.15);
+    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.7));
+}
+
+/* 🎨 SECCIONES */
+section.bg-gray-800 {
+    background: transparent !important;
+    border: none !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+}
+
+.text-cyan-400 {
+    color: #87CEEB !important;
+    text-shadow: 0 0 20px rgba(135, 206, 235, 0.5);
+    font-weight: 700;
+}
+
+/* 🏆 CERTIFICADOS */
+.bg-gray-700 {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(135, 206, 235, 0.4);
+    transition: 0.3s;
+}
+
+.bg-gray-700:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 215, 0, 0.6);
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+}
+
+.bg-gray-700 h3 {
+    color: #FFD700;
+}
+
+.bg-gray-700 p {
+    color: #0b3f5a;
+}
+
+/* 💻 PROYECTOS */
+.bg-purple-700 {
+    background: #001f3f; /* Azul marino sólido */
+}
+
+.bg-purple-700 h3 {
+    color: #073e53;
+}
+
+.bg-purple-700 p {
+    color: #FFD700;
+}
+
+/* 🔥 Scroll horizontal sin barra visible */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .name-title {
+        font-size: 2.5rem;
+    }
+
+    .profile-pic-container {
+        width: 120px;
+        height: 120px;
+    }
+
+    .email-container {
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+}
+
+/* 💻 Proyectos - fondo limpio sin azul */
+.bg-purple-700 {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.bg-purple-700:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.25);
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
